@@ -80,7 +80,7 @@ main { padding-top: var(--nav-height); }
 .games-section { padding-block: 125px 130px; }
 .gallery-heading h2 { font-size: clamp(42px, 4.7vw, 66px); font-weight: 750; line-height: 1.15; }
 .gallery-heading > p { margin-top: 25px; font-size: 19px; color: var(--secondary); }
-.game-picker { display: flex; align-items: center; gap: 34px; margin-top: 48px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; border-bottom: 1px solid var(--line); }
+.game-picker { display: flex; align-items: center; gap: 34px; margin-top: 48px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--secondary) transparent; border-bottom: 1px solid var(--line); }
 .game-picker button { flex-shrink: 0; position: relative; min-height: 52px; padding: 8px 0 16px; border: 0; background: none; color: var(--secondary); font-size: 16px; white-space: nowrap; }
 .game-picker button:focus-visible { outline-offset: -3px; }
 .game-picker button[aria-selected="true"] { color: var(--ink); font-weight: 650; }
@@ -209,7 +209,7 @@ main { padding-top: var(--nav-height); }
   .gallery-heading > p { font-size: 16px; }
   .game-picker { margin-top: 30px; gap: 27px; }
   .game-picker button { font-size: 14px; }
-  :lang(ko) .game-picker { gap: clamp(14px, 5vw, 26px); }
+  html:lang(ko) .game-picker { gap: clamp(14px, 5vw, 26px); }
   .gallery-surface { margin-top: 24px; }
   .game-panel { display: flex; flex-direction: column-reverse; align-items: stretch; min-height: 0; gap: 36px; padding: 40px 24px 45px; }
   .gallery-visual { width: min(68vw, 250px); align-self: center; }
