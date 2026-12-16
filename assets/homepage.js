@@ -94,7 +94,14 @@
       const selected = tab.dataset.game === id;
       tab.setAttribute("aria-selected", String(selected));
       tab.tabIndex = selected ? 0 : -1;
-      if (selected && focus) tab.focus();
+      if (!selected) return;
+      if (focus) tab.focus();
+      // A link to a later game can open with its tab outside the mobile strip.
+      const picker = tab.parentElement;
+      const bounds = picker.getBoundingClientRect();
+      const item = tab.getBoundingClientRect();
+      if (item.left < bounds.left) picker.scrollLeft += item.left - bounds.left;
+      else if (item.right > bounds.right) picker.scrollLeft += item.right - bounds.right;
     });
   };
 
@@ -154,12 +161,13 @@
     const media = gsap.matchMedia();
     media.add({
       desktop: "(min-width: 768px)", mobile: "(max-width: 767px)",
+      portrait: "(min-width: 768px) and (max-aspect-ratio: 4/5)",
       motion: "(prefers-reduced-motion: no-preference)",
       // Short mobile viewports keep the static stage's minimum height so copy clears the screen fan.
       tall: "(min-width: 768px) and (min-height: 561px), (max-width: 767px) and (min-height: 800px)"
     }, (context) => {
       if (!context.conditions.motion || !context.conditions.tall) return;
-      const mobile = context.conditions.mobile;
+      const {mobile, portrait} = context.conditions;
       const navHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-height"));
       document.documentElement.classList.add("motion-enabled");
       const heroStage = document.querySelector(".hero-stage");
@@ -178,14 +186,19 @@
           y: Math.abs(index) * 22, rotation: index * 5,
           scale: 1 - Math.abs(index) * .08, autoAlpha: 1
         }, {
-          x: () => index ? index * innerWidth * .5 : (mobile ? 0 : innerWidth * .2),
+          x: () => index ? index * innerWidth * .5 : (mobile ? 0 : innerWidth * (portrait ? .18 : .2)),
           y: () => {
             if (index) return 35;
             const baseCenter = lineup.offsetTop + screen.offsetHeight / 2;
             return heroStage.offsetHeight * (mobile ? .66 : .55) - baseCenter;
           },
           rotation: 0,
-          scale: () => index ? .82 : heroStage.offsetHeight * (mobile ? .55 : .82) / screen.offsetHeight,
+          scale: () => {
+            if (index) return .82;
+            const height = heroStage.offsetHeight * (mobile ? .55 : .82);
+            const widthLimit = portrait ? (heroStage.clientWidth * .64 - 48) * 844 / 390 : Infinity;
+            return Math.min(height, widthLimit) / screen.offsetHeight;
+          },
           autoAlpha: index ? 0 : 1, duration: .7, ease: "none"
         }, .08);
       });

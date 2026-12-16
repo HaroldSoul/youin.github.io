@@ -1,6 +1,6 @@
 # YOU IN? 공식 홈페이지
 
-친구와 함께하는 소셜 파티 게임 YouIN의 공개 소개, 개인정보처리방침, 사용자 지원 사이트입니다. 앱은 iOS / Android 출시 준비 중입니다.
+친구와 함께하는 소셜 파티 게임 YouIN의 공개 소개, 개인정보처리방침, 사용자 지원 사이트입니다. Android 앱은 [Google Play](https://play.google.com/store/apps/details?id=com.haroldsoul.youin)에서 설치할 수 있습니다. iOS 설치 링크는 공개 페이지를 확인한 후 추가합니다.
 
 - 공개 사이트: **https://haroldsoul.github.io/youin.github.io/**
 - 공개 저장소: https://github.com/HaroldSoul/youin.github.io
@@ -20,36 +20,27 @@
 | `privacy/index.html`, `en/privacy/index.html` | 정책 전문 (한·영 함께 수정) |
 | `support/index.html`, `en/support/index.html` | FAQ 및 문의 안내 |
 | `404.html` | 잘못된 중첩 주소에서도 동작하는 한·영 안내 |
-| `assets/styles.css` | 색상 토큰, 레이아웃, 반응형, 접근성 |
+| `assets/homepage.css`, `assets/homepage.js` | 홈 레이아웃, 스크롤 연출, 게임 탭과 영상 재생 |
+| `assets/styles.css` | 지원, 정책, 404 페이지의 공통 스타일 |
 | `assets/language.js` | 시스템 언어 및 저장된 선호 언어 선택 |
-| `assets/site.js` | 언어 링크, 문의 주소 및 게임 모션 동작 |
-| **`assets/config.js`** | **버그 신고 폼·일반 문의·승인된 지원 이메일을 관리하는 유일한 곳** |
+| `assets/site.js` | 언어 전환 시 위치 유지, 스토어 및 문의 링크 적용 |
+| **`assets/config.js`** | **설치 링크, 제안·신고 폼과 승인된 지원 이메일** |
 | `assets/app-icon.svg`, `.png` | 사용자가 공개 사용을 승인한 앱 아이콘 |
 | `assets/favicon-32.png`, `apple-touch-icon.png` | 앱 아이콘에서 크기 변환한 사이트 아이콘 |
-| `assets/screenshots/` | `develop` `1cd8cad` 앱에서 검증한 실제 화면·모션 포스터 6장 (원본 비율 유지) |
-| `assets/motion/` | 활성 게임 섹션에서 한 번 재생되는 검증된 무음 MP4 4개 |
-| `assets/og-card.png` | 타이포그래피와 제공된 앱 스크린샷으로 구성한 1200 × 630 공유 이미지 |
+| `assets/screenshots/` | 승인된 게임 화면 및 영상 포스터 |
+| `assets/motion/` | 소개 및 게임 탭용 무음 클립. 원본과 사용 범위는 폴더 내 README 참조 |
+| `assets/og-ko.jpg`, `assets/og-en.jpg` | 공유 미리보기. `docs/share-cards.html`과 `#en`을 1200 × 630으로 캡처합니다. 예전 `og-card.png` 주소에는 한국어판을 제공합니다. |
 | `sitemap.xml`, `robots.txt` | 공개 페이지 목록 및 크롤링 안내 |
 | `.github/ISSUE_TEMPLATE/` | 일반 지원용 Issue 선택 화면 설정 |
 | `.github/workflows/pages.yml` | `main` 푸시 시 GitHub Pages 배포 |
 
-본문은 JavaScript 없이도 읽을 수 있습니다. KO/EN은 같은 페이지의 다른 언어로 이동합니다. 첫 방문은 영어 시스템 언어에 영어, 그 밖에는 한국어를 사용하며, 명시적으로 선택한 언어가 우선합니다. `?lang=ko` / `?lang=en`으로 링크의 언어를 고정할 수도 있습니다. 저장소 접근이 차단돼도 언어 링크는 작동합니다.
+JavaScript를 끄면 다섯 게임의 설명이 차례로 보입니다. 한국어 기본 경로에서는 저장한 언어 또는 브라우저 언어를 따르고, `/en/` 경로는 영어로 열립니다. `?lang=ko`와 `?lang=en`이 우선합니다. KO/EN 전환 시 선택한 게임과 정책 목차 위치를 유지합니다.
 
-공개 사이트는 카메라 권한을 요청하지 않습니다. 홈페이지 언어 설정과 호스팅 요청 정보는 앱의 온디바이스 카메라 처리와 별개입니다. 광고 및 UMP는 **앱 출시 시 도입 예정**으로 표시합니다. 앱 기능/SDK가 변경되면 정책, FAQ, 스토어 개인정보 공개 내용과 함께 확인하고 날짜를 갱신하세요.
+홈페이지는 카메라나 마이크 권한을 요청하지 않습니다. 앱의 광고·분석·오류 진단과 웹사이트의 언어 저장은 별개입니다. 기능이나 SDK가 바뀌면 양쪽 언어의 정책과 FAQ, 스토어 정보를 대조합니다.
 
-## 문의 채널 변경
+## 설치 및 문의 링크
 
-`assets/config.js`에서 공개 문의 주소를 관리합니다.
-
-- `bugReportForm`: 한국어·영어 공용 Google Forms 버그 신고 주소입니다. 지원 페이지의 주 버튼에 사용합니다.
-- `supportIssues`: 개인정보·기타 문의를 위한 공개 GitHub Issues 주소입니다.
-- `supportEmail`: 승인된 공개 지원 이메일이 생기면 입력합니다. 값이 있으면 일반 문의 링크와 개인정보처리방침의 문의 버튼이 이메일로 전환됩니다.
-
-버그 신고 폼은 JavaScript가 꺼져도 HTML의 동일한 폼 주소로 열립니다. 전용 지원 이메일은 아직 비어 있으며 개인 이메일을 포함하지 않았습니다. Google Forms 또는 GitHub Issues에 얼굴 사진·카메라 영상·비밀번호 등 민감한 정보를 제출하지 말라는 안내를 유지하세요. GitHub Issues의 게시 내용은 공개됩니다.
-
-## 게임 제안 폼
-
-홈페이지의 `이 게임 만들어주세요!`와 `Pitch this game!` 버튼은 같은 한·영 Google Form을 엽니다. 응답은 공개 GitHub Issue로 게시되지 않으며, Google Forms 응답 관리 화면에서 확인합니다. 폼 주소를 바꿀 때는 한국어와 영어 홈페이지의 `next-game-button` 링크를 함께 갱신합니다. 일반 지원 문의용 GitHub Issue는 계속 사용할 수 있습니다.
+`assets/config.js`와 한·영 HTML의 기본 링크를 함께 수정합니다. 설치 링크는 각 페이지의 언어를 사용합니다. 지원 이메일, 버그 신고와 게임 요청 양식은 앱의 MY → 설정과 동일합니다. 지원 이메일은 `mailto:`로 연결하며 얼굴 사진·카메라 영상·비밀번호 등 민감한 정보를 보내지 말라는 안내를 유지합니다.
 
 ## 로컬 확인
 
@@ -72,7 +63,7 @@ python3 -m http.server 8001 --directory "$preview_dir"
 ## 배포
 
 1. 홈페이지 파일을 수정하고 로컬에서 모바일·데스크톱, 한국어·영어, 정책·지원, 키보드와 링크를 확인합니다.
-2. `main`에 커밋하고 push합니다.
+2. 수정 브랜치에서 PR을 열고 검토 후 `main`에 병합합니다.
 3. GitHub 저장소 Settings → Pages → Source를 **GitHub Actions**로 설정합니다.
 4. `Deploy official website to GitHub Pages` 워크플로 성공과 실제 공개 URL을 확인합니다.
 
@@ -99,7 +90,7 @@ google.com, pub-2220559415412771, DIRECT, f08c47fec0942fa0
 - [x] hostname 루트 `/app-ads.txt`의 200 일반 텍스트 응답을 확인한다.
 - [ ] App Store / Google Play의 개발자 웹사이트를 해당 도메인으로 설정하고 반영을 확인한다.
 - [ ] AdMob에서 크롤링/인증 상태를 확인한다. 웹파일 게시와 AdMob 인증 완료를 구분한다.
-- [ ] 실제 광고 SDK, UMP 화면, 연령 설정과 정책·스토어 공개 내용을 대조한 후 출시한다.
+- [ ] 앱을 업데이트할 때 광고 SDK, UMP 화면, 연령 설정과 정책·스토어 공개 내용을 대조한다.
 
 ## 커스텀 도메인으로 이전할 때
 
@@ -117,6 +108,6 @@ GitHub Pages의 Custom domain과 DNS를 설정한 뒤 HTTPS를 활성화합니�
 
 ## 자산 및 저장소 경계
 
-비공개 앱 저장소는 수정하지 않습니다. 공개 사용이 승인된 앱 아이콘과 원격 `develop` 커밋 `1cd8cad88aa6798aaa46dd02c1758b2ba16bbb78`에서 다시 캡처한 이미지 6장을 사용합니다. 홈과 라스트 킥은 최신 결과 정지 화면이며, 딱 걸렸어·펀치 킹·간당간당은 `homepage-current-2026-09-27-1cd8cad/homepage-ready.zip`에서 검증된 무음 MP4와 정확히 일치하는 최종 프레임 poster를 사용합니다. 누가 더?의 한국어·영어 영상과 이미지 리소스는 2026-09-29에 남성 NPC 도윤을 선택해 다시 캡처했으며 질문은 `누가 더 예뻐?` / `Who is prettier?`로 유지합니다. 이전 `ui-screenshots-2026-09-27` 및 `homepage-motion-2026-09-27` 산출물은 사용하지 않습니다. 별도 개발 파일과 앱 Git 기록은 포함하지 않습니다. 승인된 앱 화면 외에 개발용 사진이나 fixture를 추가하지 않습니다. 공개 PNG와 MP4는 390 × 844이며, 영상은 활성 섹션에서 한 번 재생되고 모션 감소 설정에서는 poster로 유지됩니다. 최신 런타임에 승인된 결과 클립이 없는 라스트 킥은 정지 화면만 제공합니다.
+공개용으로 승인된 앱 화면과 미디어만 사용합니다. 앱 소스, 개발용 사진이나 검수 파일은 추가하지 않습니다. 라스트 킥은 정지 화면을 유지합니다. 누가 더?는 도윤의 인터뷰 영상을 공용으로 쓰고 대사를 언어별 HTML로 표시합니다. 펀치 킹과 간당간당은 한국어와 영어가 각각 다른 영상입니다. 영문 간당간당 영상은 한글 프레임이 수정된 저장소 파일을 유지합니다.
 
-화면 캡처는 로컬 `output/playwright/`에 저장하며 Git에서는 제외합니다. 검증 기록은 `docs/verification.md`에 정리합니다.
+홈 영상은 보이는 동안 반복되며 모션 감소 설정에서는 포스터를 표시합니다. 게임 탭에서는 기본 재생 컨트롤로 영상을 볼 수 있습니다. 이전 검수 기록은 `docs/verification.md`에서 확인할 수 있습니다.

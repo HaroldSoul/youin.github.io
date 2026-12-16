@@ -1,8 +1,16 @@
 # Homepage game motion assets
 
+## December 2026
+
+The site plays videos in view and respects reduced motion. Last Kick uses a still. Lie Detector loops the reaction in the opening sequence. Punch King and On the Edge use first-frame posters in Korean (`*-start.jpg`) and English (`*-start.webp`). Keep the corrected English On the Edge video in this repository.
+
+Who More? uses `doyun.mp4`, the unmodified silent Doyun answering clip from the active cast (858 × 1074, SHA-256 `39e0f825c29da442835bcad5ae3e335fe44d6e968ba22d73c1ff9f3cb5fcb51d`). `../screenshots/doyun.jpg` is its opening frame. Both languages use this interview with a localized sample line from the game. The September question captures below are retained for reference only.
+
+## September 2026 sources
+
 These muted clips were exported from the YouIN app at remote `develop` commit `1cd8cad88aa6798aaa46dd02c1758b2ba16bbb78` for the official homepage on 2026-09-27. Who More? was recaptured in Korean and English on 2026-09-29 with Doyun selected as the judge. The verified source package is `homepage-current-2026-09-27-1cd8cad/homepage-ready.zip`; it supersedes the earlier `ui-screenshots-2026-09-27` and `homepage-motion-2026-09-27` packages.
 
-Each clip plays once when its homepage scene becomes active and holds on the final frame. Korean videos use their final-frame PNG as the video poster. English videos use a matching `*-start.webp` first-frame poster so playback starts without swapping from the final result to the opening frame. The linked PNG remains the final decoded video frame.
+The following sections document the original export, including superseded captures.
 
 | Game | File | Duration | SHA-256 |
 | --- | --- | ---: | --- |
