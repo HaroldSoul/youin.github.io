@@ -4,34 +4,34 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#e9e6e0" />
-    <title>YOU IN? - Think of a friend. Call them out.</title>
-    <meta name="description" content="A social party game for friends. Explore Caught You, Last Kick, Who More?, Punch King, and Overflow. Coming to iOS and Android." />
+    <title>YOU IN? Party Games</title>
+    <meta name="description" content="Get YOU IN? on Google Play. Play Lie Detector, Last Kick, Who More?, Punch King and On the Edge with friends on one phone or two nearby phones." />
     <link rel="canonical" href="https://haroldsoul.github.io/youin.github.io/en/" />
     <link rel="alternate" hreflang="ko" href="../" />
     <link rel="alternate" hreflang="en" href="./" />
     <link rel="alternate" hreflang="x-default" href="../" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="YOU IN?" />
-    <meta property="og:title" content="YOU IN? - Think of a friend. Call them out." />
-    <meta property="og:description" content="A social party game for friends. Explore Caught You, Last Kick, Who More?, Punch King, and Overflow. Coming to iOS and Android." />
+    <meta property="og:title" content="YOU IN? Party Games" />
+    <meta property="og:description" content="Get YOU IN? on Google Play. Play Lie Detector, Last Kick, Who More?, Punch King and On the Edge with friends on one phone or two nearby phones." />
     <meta property="og:url" content="https://haroldsoul.github.io/youin.github.io/en/" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:locale:alternate" content="ko_KR" />
-    <meta property="og:image" content="https://haroldsoul.github.io/youin.github.io/assets/og-card.png?v=1cd8cad-20260927" />
+    <meta property="og:image" content="https://haroldsoul.github.io/youin.github.io/assets/og-en.jpg?v=20261217" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="YOU IN? - Think of a friend. Call them out." />
+    <meta property="og:image:alt" content="YOU IN? – Five party games for friends on Google Play" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="../assets/app-icon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png" />
-    <link rel="stylesheet" href="../assets/homepage.css?v=20261002-story-scale-r1" />
-    <script src="../assets/language.js"></script>
-    <script src="../assets/config.js?v=20260928-bug-report" defer></script>
-    <script src="../assets/site.js?v=20261002-product-home-r1" defer></script>
+    <link rel="stylesheet" href="../assets/homepage.css?v=20261217-1" />
+    <script src="../assets/language.js?v=20261217-1"></script>
+    <script src="../assets/config.js?v=20261217-1" defer></script>
+    <script src="../assets/site.js?v=20261217-1" defer></script>
     <script src="../assets/vendor/gsap.min.js?v=3.15.0" defer></script>
     <script src="../assets/vendor/ScrollTrigger.min.js?v=3.15.0" defer></script>
-    <script src="../assets/homepage.js?v=20261002-punch-story-r1" defer></script>
+    <script src="../assets/homepage.js?v=20261217-1" defer></script>
     <noscript><style>
       .game-picker { display: none; }
       .game-panel[hidden] { display: grid !important; }
@@ -42,11 +42,12 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="local-nav">
       <a class="brand" href="#intro" aria-label="YOU IN?">
-        <img src="../assets/app-icon.png" width="27" height="27" alt="" />
+        <img src="../assets/apple-touch-icon.png" width="27" height="27" alt="" />
         <span>YOU IN?</span>
       </a>
       <nav aria-label="Main navigation">
         <a href="#intro">Games</a>
+        <a class="nav-support" href="support/">Support</a>
         <a class="nav-idea" href="#next-game">Suggest a game</a>
         <div class="language-picker" role="group" aria-label="Choose language">
           <a href="../?lang=ko" data-language="ko" lang="ko" hreflang="ko" aria-label="한국어">KO</a>
@@ -60,21 +61,29 @@
         <div class="hero-stage">
           <div class="hero-copy">
             <h1 id="hero-title">YOU IN?</h1>
-            <p class="hero-tagline">Think of a friend. Call them out.</p>
-            <p class="hero-description">Questions, reactions, and playful penalties.</p>
-            <a class="action" href="#games">Meet the games <span aria-hidden="true">→</span></a>
+            <p class="hero-tagline">Up for one more round?</p>
+            <p class="hero-description">Five party games to play with friends.</p>
+            <div class="hero-actions">
+              <a class="action" data-play-link href="https://play.google.com/store/apps/details?id=com.haroldsoul.youin&amp;hl=en">Get it on Google Play <span aria-hidden="true">↗</span></a>
+              <a class="browse-link" href="#games">Explore games <span aria-hidden="true">↓</span></a>
+            </div>
           </div>
           <figure class="hero-lineup" aria-label="Five YouIN game screens">
             <div class="hero-screen" data-position="-2"><img src="../assets/screenshots/last-kick-en.png" width="390" height="844" alt="Last Kick app screen" /></div>
-            <div class="hero-screen" data-position="-1"><img src="../assets/screenshots/who-more-en.png" width="390" height="844" alt="Who More? app screen" /></div>
-            <div class="hero-screen hero-screen-main" data-position="0"><video id="caught-film" src="../assets/motion/caught-you-en.mp4" poster="../assets/screenshots/caught-you-en.png" width="390" height="844" data-motion-start="2" muted playsinline preload="metadata" aria-label="Caught You app video"></video></div>
-            <div class="hero-screen" data-position="1"><img src="../assets/screenshots/punch-king-en.png" width="390" height="844" alt="Punch King app screen" /></div>
-            <div class="hero-screen" data-position="2"><img src="../assets/screenshots/overflow-en.png" width="390" height="844" alt="Overflow app screen" /></div>
+            <div class="hero-screen" data-position="-1">
+              <div class="interview">
+                <img src="../assets/screenshots/doyun.jpg" width="858" height="1074" alt="" />
+                <div class="interview-line"><span>Who More? · Doyun</span><strong>“Now I find myself drawn to a bright smile.”</strong></div>
+              </div>
+            </div>
+            <div class="hero-screen hero-screen-main" data-position="0"><video id="caught-film" src="../assets/motion/caught-you-en.mp4" poster="../assets/screenshots/caught-you-en.png" width="390" height="844" data-motion-start="2" muted playsinline preload="metadata" aria-label="Lie Detector app video"></video></div>
+            <div class="hero-screen" data-position="1"><img src="../assets/screenshots/punch-king-en-start.webp" width="390" height="844" alt="Punch King app screen" /></div>
+            <div class="hero-screen" data-position="2"><img src="../assets/screenshots/overflow-en-start.webp" width="390" height="844" alt="On the Edge app screen" /></div>
           </figure>
           <div class="hero-focus" aria-hidden="true">
-            <p>Caught You</p>
-            <h2>That face. <br />Caught you.</h2>
-            <p class="focus-description">Ask a friend a question.<br />Let their reaction play the round.</p>
+            <p>Lie Detector</p>
+            <h2>Your face <br />gave it away.</h2>
+            <p class="focus-description">Ask a friend a question.<br />Watch their face as they answer.</p>
             <p class="focus-note">Entertainment only. It is not a scientific lie detector.</p>
           </div>
         </div>
@@ -84,8 +93,8 @@
         <div class="story-stage">
           <div class="story-copy">
             <p class="game-name">Punch King</p>
-            <h2 id="punch-title">One swing.<br />Everyone cheers.</h2>
-            <p class="story-description">Step up while your friends watch.<br />Turn a quick challenge into a big laugh.</p>
+            <h2 id="punch-title">One move.<br />Ten walls.</h2>
+            <p class="story-description">Wait for the cue, then make one short move.<br />Can you get from foam to the vault door?</p>
             <a class="story-link" href="#punch-king">Explore Punch King <span aria-hidden="true">↗</span></a>
           </div>
           <figure class="story-visual">
@@ -97,72 +106,110 @@
       <section class="story-track story-overflow" id="overflow-story" aria-labelledby="overflow-title">
         <div class="story-stage">
           <div class="story-copy">
-            <p class="game-name">Overflow</p>
+            <p class="game-name">On the Edge</p>
             <h2 id="overflow-title">Stop now.<br />Or one more?</h2>
-            <p class="story-description">Take turns pouring into the same cup.<br />2–6 players. One drop too far, and you lose.</p>
-            <a class="story-link" href="#overflow">Explore Overflow <span aria-hidden="true">↗</span></a>
+            <p class="story-description">Hold to pour. Lift your finger to stop.<br />Leave the next drop to your friend.</p>
+            <a class="story-link" href="#overflow">Explore On the Edge <span aria-hidden="true">↗</span></a>
           </div>
           <figure class="story-visual">
-            <video src="../assets/motion/overflow-en.mp4" poster="../assets/screenshots/overflow-en-start.webp" width="390" height="844" muted playsinline loop controls preload="metadata" aria-label="Pouring water into the cup in Overflow"></video>
+            <video src="../assets/motion/overflow-en.mp4" poster="../assets/screenshots/overflow-en-start.webp" width="390" height="844" muted playsinline loop controls preload="metadata" aria-label="Pouring water into the cup in On the Edge"></video>
           </figure>
         </div>
       </section>
 
       <section class="games-section content-width" id="games" aria-labelledby="games-title">
         <div class="gallery-heading">
-          <h2 id="games-title">One gathering.<br />Five games.</h2>
-          <p>From a suspicious expression to the final kick.<br />Pick your game for today.</p>
+          <h2 id="games-title">Five games.<br />Who’s up first?</h2>
+          <p>Pass one phone around or connect two nearby.<br />Pick a game to see what you need.</p>
         </div>
         <div class="game-picker" role="tablist" aria-label="Choose a game">
           <button id="tab-last-kick" role="tab" aria-selected="true" aria-controls="last-kick" tabindex="0" data-game="last-kick">Last Kick</button>
           <button id="tab-who-more" role="tab" aria-selected="false" aria-controls="who-more" tabindex="-1" data-game="who-more">Who More?</button>
           <button id="tab-punch-king" role="tab" aria-selected="false" aria-controls="punch-king" tabindex="-1" data-game="punch-king">Punch King</button>
-          <button id="tab-overflow" role="tab" aria-selected="false" aria-controls="overflow" tabindex="-1" data-game="overflow">Overflow</button>
-          <button id="tab-caught" role="tab" aria-selected="false" aria-controls="caught" tabindex="-1" data-game="caught">Caught You</button>
+          <button id="tab-overflow" role="tab" aria-selected="false" aria-controls="overflow" tabindex="-1" data-game="overflow">On the Edge</button>
+          <button id="tab-caught" role="tab" aria-selected="false" aria-controls="caught" tabindex="-1" data-game="caught">Lie Detector</button>
         </div>
         <div class="gallery-surface">
           <section class="game-panel" id="last-kick" role="tabpanel" aria-labelledby="tab-last-kick" tabindex="0">
             <figure class="gallery-visual"><img src="../assets/screenshots/last-kick-en.png" width="390" height="844" loading="lazy" alt="Last Kick app screen" /></figure>
-            <div class="gallery-copy"><p class="game-name">Last Kick</p><h3>Nobody knows<br />until the final kick.</h3><p>Connect nearby, play a quick round, and keep teasing the result long after the game is over.</p></div>
+            <div class="gallery-copy">
+              <p class="game-name">Last Kick</p>
+              <h3>Shoot or save?</h3>
+              <p>Connect two phones for a single penalty. One of you takes the shot. The other reads the kicker and dives for the save.</p>
+              <p class="play-mode">2 players · 2 nearby phones</p>
+              <p class="game-note"><a href="https://static.makehumancommunity.org/assets/assetpacks/pants03.html" title="elvs_male_swim_shorts1">Shorts by Elvaerwyn</a> · CC BY<br />Adapted and recolored for the player.</p>
+            </div>
           </section>
           <section class="game-panel" id="who-more" role="tabpanel" aria-labelledby="tab-who-more" tabindex="0" hidden>
-            <figure class="gallery-visual"><video src="../assets/motion/who-more-en.mp4" poster="../assets/screenshots/who-more-en-start.webp" width="390" height="844" muted playsinline loop preload="none" aria-label="Who More? app video"></video></figure>
-            <div class="gallery-copy"><p class="game-name">Who More?</p><h3>Whose type<br />am I today?</h3><p>A fictional NPC with a different taste every round. The choice is fun precisely because it means nothing.</p><p class="game-note">A fictional preference, not an objective appearance rating.</p></div>
+            <figure class="gallery-visual">
+              <div class="interview">
+                <video src="../assets/motion/doyun.mp4" poster="../assets/screenshots/doyun.jpg" width="858" height="1074" muted playsinline loop controls preload="none" aria-label="Doyun’s interview"></video>
+                <div class="interview-line"><span>Who More? · Doyun</span><strong>“Now I find myself drawn to a bright smile.”</strong></div>
+              </div>
+            </figure>
+            <div class="gallery-copy">
+              <p class="game-name">Who More?</p>
+              <h3>Who will<br />Doyun pick?</h3>
+              <p>If you both agree to play, choose one photo each. Listen to what a fictional character likes and guess which photo they’ll pick. Try a different character with the same pair.</p>
+              <p class="play-mode">2 players · 1 phone</p>
+              <p class="game-note">Each pick is just for fun.</p>
+            </div>
           </section>
           <section class="game-panel" id="punch-king" role="tabpanel" aria-labelledby="tab-punch-king" tabindex="0" hidden>
-            <figure class="gallery-visual"><video src="../assets/motion/punch-king-en.mp4" poster="../assets/screenshots/punch-king-en-start.webp" width="390" height="844" muted playsinline loop preload="none" aria-label="Punch King app video"></video></figure>
-            <div class="gallery-copy"><p class="game-name">Punch King</p><h3>One challenge.<br />One big laugh.</h3><p>Step up while your friends watch, take a playful swing, and turn a quick challenge into the loudest moment.</p></div>
+            <figure class="gallery-visual"><video src="../assets/motion/punch-king-en.mp4" poster="../assets/screenshots/punch-king-en-start.webp" width="390" height="844" muted playsinline loop controls preload="none" aria-label="Punch King app video"></video></figure>
+            <div class="gallery-copy">
+              <p class="game-name">Punch King</p>
+              <h3>Can you beat<br />my score?</h3>
+              <p>Clear some space, hold your phone firmly and make a short motion in the air. Practice solo or take turns with a friend to see how many walls you can break.</p>
+              <p class="play-mode">Solo or 1 vs 1 · 1 or 2 phones</p>
+              <p class="game-note">Your score reflects timing and movement in the game.</p>
+            </div>
           </section>
           <section class="game-panel" id="overflow" role="tabpanel" aria-labelledby="tab-overflow" tabindex="0" hidden>
-            <figure class="gallery-visual"><video src="../assets/motion/overflow-en.mp4" poster="../assets/screenshots/overflow-en-start.webp" width="390" height="844" muted playsinline loop preload="none" aria-label="Overflow app video"></video></figure>
-            <div class="gallery-copy"><p class="game-name">Overflow</p><h3>One drop too far.<br />You lose.</h3><p>Take turns pouring into the same cup in a 2 to 6 player game of nerve. Miss the moment to stop, and the final drop is yours.</p></div>
+            <figure class="gallery-visual"><video src="../assets/motion/overflow-en.mp4" poster="../assets/screenshots/overflow-en-start.webp" width="390" height="844" muted playsinline loop controls preload="none" aria-label="On the Edge app video"></video></figure>
+            <div class="gallery-copy">
+              <p class="game-name">On the Edge</p>
+              <h3>Your turn.<br />Steady now.</h3>
+              <p>Pick a cup and set the water level. See how many pours you can manage alone or take turns with a friend. Turn on sound reactions and even a laugh can make the water ripple.</p>
+              <p class="play-mode">Solo or 1 vs 1 · 1 or 2 phones</p>
+            </div>
           </section>
           <section class="game-panel" id="caught" role="tabpanel" aria-labelledby="tab-caught" tabindex="0" hidden>
-            <figure class="gallery-visual"><video src="../assets/motion/caught-you-en.mp4" poster="../assets/screenshots/caught-you-en-start.webp" width="390" height="844" muted playsinline loop preload="none" aria-label="Caught You app video"></video></figure>
-            <div class="gallery-copy"><p class="game-name">Caught You</p><h3>Your question.<br />The camera catches<br />the reaction.</h3><p>One question. One suspicious expression. Put a friend on the spot and let their reaction play the round.</p><p class="game-note">For entertainment only. Not a scientific lie detector.</p></div>
+            <figure class="gallery-visual"><video src="../assets/motion/caught-you-en.mp4" poster="../assets/screenshots/caught-you-en-start.webp" width="390" height="844" muted playsinline loop controls preload="none" aria-label="Lie Detector app video"></video></figure>
+            <div class="gallery-copy">
+              <p class="game-name">Lie Detector</p>
+              <h3>“You said you’d left.<br />Were you still in bed?”</h3>
+              <p>Ask a question and let the camera catch the expression on your friend’s face as they answer. See the game’s verdict, then swap roles.</p>
+              <p class="play-mode">2 players · 1 phone</p>
+              <p class="game-note">For entertainment only. The game cannot detect lies.</p>
+            </div>
           </section>
         </div>
+        <p class="games-note">Some game screens are in Korean. Tap EN in the instructions for Lie Detector or Who More? to play in English. Some characters, backgrounds and video clips were made with generative AI.</p>
       </section>
 
       <section class="privacy-section content-width" id="privacy" aria-labelledby="privacy-title">
-        <h2 id="privacy-title">Laugh with your friends.<br />Camera data stays on your device.</h2>
+        <h2 id="privacy-title">Your phone handles<br />the camera work.</h2>
         <div class="privacy-body">
-          <p>Camera footage and photos are processed on your device for reaction effects and gameplay. Originals are not uploaded to our servers or stored permanently.</p>
-          <p>Temporary face-analysis data is designed to be discarded after a round or when you exit the game.</p>
+          <p>Your phone processes expressions, photos and optional microphone input locally. The app doesn’t automatically upload your original photos, video or audio.</p>
+          <p>Scores and results can stay in your history under MY. Check shared images for photos before sending. See the privacy policy for details about ads, analytics and crash reports.</p>
           <a class="text-link" href="privacy/">Privacy Policy <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
       <section class="idea-section content-width" id="next-game" aria-labelledby="idea-title">
-        <h2 id="idea-title">The next game<br />is still unwritten.</h2>
-        <p>Tell us which moment with friends should become a game.<br />A great idea could be the start of the next YouIN.</p>
-        <a class="action" href="https://docs.google.com/forms/d/e/1FAIpQLSc1MYcngYG8amJCzjuibhah1JOLcP3KrZ5KxR39UUlbij3KSg/viewform?usp=publish-editor" target="_blank" rel="noopener">Pitch this game! <span aria-hidden="true">↗</span></a>
+        <h2 id="idea-title">What does your<br />group play?</h2>
+        <p>Tell us the rules of a game you play with friends. It could be our next one.</p>
+        <a class="action" data-request-link href="https://docs.google.com/forms/d/e/1FAIpQLSc1MYcngYG8amJCzjuibhah1JOLcP3KrZ5KxR39UUlbij3KSg/viewform" target="_blank" rel="noopener">Request a game <span aria-hidden="true">↗</span></a>
         <p class="idea-note">Your idea is sent through Google Forms. Please do not include personal information.</p>
       </section>
     </main>
 
     <footer class="site-footer content-width" id="release">
-      <div class="footer-release"><strong>YOU IN?</strong><p>Getting ready for iOS and Android.</p></div>
+      <div class="footer-release">
+        <strong>YOU IN?</strong>
+        <p><a data-play-link href="https://play.google.com/store/apps/details?id=com.haroldsoul.youin&amp;hl=en">Get it on Google Play ↗</a> · iOS coming later</p>
+      </div>
       <nav aria-label="Footer navigation"><a href="privacy/">Privacy Policy</a><a href="support/">Support</a></nav>
       <span>© 2026 YouIN</span>
     </footer>

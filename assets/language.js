@@ -11,14 +11,13 @@
   }
   const requested = new URLSearchParams(location.search).get("lang");
   const current = document.documentElement.lang;
-  const preferred = /^(ko|en)$/.test(requested || "")
-    ? requested
-    : /^(ko|en)$/.test(saved || "")
-      ? saved
-      : (navigator.language || "").toLowerCase().startsWith("en")
-        ? "en"
-        : "ko";
-  if (requested === "ko" || requested === "en") {
+  // An explicit /en/ link (including links from the app) always opens in English.
+  const isLanguage = (value) => value === "ko" || value === "en";
+  const fallback = (navigator.language || "").toLowerCase().startsWith("en") ? "en" : "ko";
+  const preferred = isLanguage(requested) ? requested
+    : current === "en" ? current
+    : isLanguage(saved) ? saved : fallback;
+  if (isLanguage(requested)) {
     try {
       localStorage.setItem("youin-language", requested);
     } catch (_) {
